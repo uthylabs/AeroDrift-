@@ -1,0 +1,6 @@
+{
+  "name": "Aero Drift — Sneaker Colourway Selector",
+  "description": "Full-screen sneaker colourway selector with 12 dynamic themes, smooth animations, and interactive bag/shipping state.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
